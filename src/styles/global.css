@@ -1,0 +1,9 @@
+* {
+    background: linear-gradient(180deg, #0f172a, #0b1220);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    html, body, #root {height: 100%;}
+}
